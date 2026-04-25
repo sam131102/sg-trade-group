@@ -25,4 +25,4 @@ python3 -m http.server 8000
 ## Contact
 
 Kelowna, British Columbia, Canada
-sam@sgtradegroup.com
+sambhav@sgtradegroup.com

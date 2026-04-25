@@ -352,10 +352,12 @@
 
   /* ── WHY SG ── */
   #why {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 6rem;
-    align-items: center;
+    display: block;
+  }
+
+  #why .section-title,
+  #why .section-body {
+    max-width: 700px;
   }
 
   .why-points {
@@ -391,52 +393,6 @@
     font-weight: 300;
     color: rgba(255,255,255,0.5);
     line-height: 1.6;
-  }
-
-  .why-visual {
-    position: relative;
-    height: 420px;
-  }
-
-  .why-card {
-    position: absolute;
-    background: rgba(255,255,255,0.04);
-    border: 1px solid rgba(200,150,42,0.2);
-    padding: 2rem;
-    border-radius: 4px;
-  }
-
-  .why-card-main {
-    width: 280px;
-    top: 40px; left: 20px;
-  }
-
-  .why-card-secondary {
-    width: 220px;
-    bottom: 30px; right: 0;
-    background: rgba(200,150,42,0.08);
-    border-color: rgba(200,150,42,0.3);
-  }
-
-  .why-card-label {
-    font-size: 0.7rem;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: var(--gold);
-    margin-bottom: 0.8rem;
-  }
-
-  .why-card-val {
-    font-family: 'Playfair Display', serif;
-    font-size: 2.2rem;
-    font-weight: 700;
-    line-height: 1;
-  }
-
-  .why-card-sub {
-    margin-top: 0.5rem;
-    font-size: 0.82rem;
-    color: rgba(255,255,255,0.45);
   }
 
   /* ── PROCESS ── */
@@ -657,8 +613,6 @@
     .hero { padding: 7rem 2rem 3rem; }
     section { padding: 4rem 2rem; }
     .services-grid { grid-template-columns: 1fr; }
-    #why { grid-template-columns: 1fr; gap: 3rem; }
-    .why-visual { display: none; }
     .process-steps { grid-template-columns: 1fr 1fr; gap: 2rem; }
     .process-steps::before { display: none; }
     #contact { grid-template-columns: 1fr; gap: 3rem; }
@@ -793,18 +747,6 @@
       </div>
     </div>
   </div>
-  <div class="why-visual">
-    <div class="why-card why-card-main reveal">
-      <div class="why-card-label">Current NBSK Market</div>
-      <div class="why-card-val">$780–$950</div>
-      <div class="why-card-sub">USD per tonne, FOB Vancouver</div>
-    </div>
-    <div class="why-card why-card-secondary reveal">
-      <div class="why-card-label">Wire Mesh Savings</div>
-      <div class="why-card-val">20–30%</div>
-      <div class="why-card-sub">Below Canadian market rate</div>
-    </div>
-  </div>
 </section>
 
 <!-- PROCESS -->
@@ -851,7 +793,7 @@
       </div>
       <div class="contact-item reveal">
         <span class="contact-item-label">Email</span>
-        <span class="contact-item-val">sam@sgtradegroup.com</span>
+        <span class="contact-item-val">sambhav@sgtradegroup.com</span>
       </div>
       <div class="contact-item reveal">
         <span class="contact-item-label">Trade Routes</span>
@@ -902,7 +844,7 @@
   <div class="footer-links">
     <a href="#services">Services</a>
     <a href="#contact">Contact</a>
-    <a href="mailto:sam@sgtradegroup.com">Email Us</a>
+    <a href="mailto:sambhav@sgtradegroup.com">Email Us</a>
   </div>
 </footer>
 
